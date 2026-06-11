@@ -1,0 +1,14 @@
+# Feed data — large binary PHPFina files, not source code
+data/
+
+# Playwright / Node
+node_modules/
+playwright-report/
+test-results/
+
+# Claude session files
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

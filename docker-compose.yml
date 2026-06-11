@@ -1,0 +1,12 @@
+services:
+  emoncms:
+    image: alexjunk/emoncms:latest
+    ports:
+      - "8081:80"
+    volumes:
+      - ./data:/data
+      - ./Modules/app:/var/www/emoncms/Modules/app
+    environment:
+      - MYSQL_USER=emoncms
+      - MYSQL_PASSWORD=emoncms
+      - TZ=Europe/London
